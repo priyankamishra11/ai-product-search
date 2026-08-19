@@ -1,0 +1,142 @@
+[
+  {
+    "id": "P001",
+    "name": "AirStride Ultra Running Shoes",
+    "category": "Footwear",
+    "description": "Lightweight mesh running shoes with breathable upper and responsive foam sole. Ideal for summer outdoor runs. Weight: 180g.",
+    "price": 3499
+  },
+  {
+    "id": "P002",
+    "name": "CloudStep Walking Sneakers",
+    "category": "Footwear",
+    "description": "Cushioned walking shoes with memory foam insole. Suitable for all-day comfort and casual wear. Available in wide fit.",
+    "price": 2199
+  },
+  {
+    "id": "P003",
+    "name": "TrailBlaze Hiking Boots",
+    "category": "Footwear",
+    "description": "Waterproof leather hiking boots with ankle support and rugged grip sole. Built for trekking and rough terrain.",
+    "price": 5999
+  },
+  {
+    "id": "P004",
+    "name": "FlexRun Pro Sports Shorts",
+    "category": "Clothing",
+    "description": "Lightweight 4-inch running shorts with built-in compression liner and sweat-wicking fabric. Perfect for hot weather training.",
+    "price": 899
+  },
+  {
+    "id": "P005",
+    "name": "CoolDry Mesh Training Tee",
+    "category": "Clothing",
+    "description": "Ultra-lightweight polyester tee with mesh panels for maximum airflow. Anti-odour treatment. Great for gym and outdoor workouts.",
+    "price": 699
+  },
+  {
+    "id": "P006",
+    "name": "ThermoShield Winter Jacket",
+    "category": "Clothing",
+    "description": "Insulated windproof jacket with fleece lining. Packable design with hood. Best for cold weather and trekking.",
+    "price": 4299
+  },
+  {
+    "id": "P007",
+    "name": "QuickDry Swim Trunks",
+    "category": "Clothing",
+    "description": "Lightweight swim shorts with quick-dry fabric and elastic waistband. Suitable for pool, beach, and casual summer wear.",
+    "price": 799
+  },
+  {
+    "id": "P008",
+    "name": "PowerBand Pro Resistance Bands Set",
+    "category": "Fitness Equipment",
+    "description": "Set of 5 resistance bands with varying tension levels. Latex-free, portable. Suitable for home workouts, stretching, and physio.",
+    "price": 1299
+  },
+  {
+    "id": "P009",
+    "name": "IronGrip Adjustable Dumbbells",
+    "category": "Fitness Equipment",
+    "description": "Space-saving adjustable dumbbells ranging from 2kg to 20kg. Quick-lock mechanism. Ideal for strength training at home.",
+    "price": 8999
+  },
+  {
+    "id": "P010",
+    "name": "YogaFlow Non-Slip Mat",
+    "category": "Fitness Equipment",
+    "description": "6mm thick TPE yoga mat with alignment lines and carrying strap. Excellent grip on smooth and rough surfaces.",
+    "price": 1499
+  },
+  {
+    "id": "P011",
+    "name": "HydroTrack 1L Water Bottle",
+    "category": "Accessories",
+    "description": "BPA-free insulated stainless steel bottle. Keeps drinks cold 24 hours, hot 12 hours. Leak-proof lid. Ideal for workouts and travel.",
+    "price": 999
+  },
+  {
+    "id": "P012",
+    "name": "SprintPulse Smartwatch",
+    "category": "Electronics",
+    "description": "Fitness smartwatch with GPS, heart rate monitor, SpO2 tracking, and 7-day battery life. Water-resistant to 50m. Running mode with pace alerts.",
+    "price": 12999
+  },
+  {
+    "id": "P013",
+    "name": "BeatFit Wireless Earbuds",
+    "category": "Electronics",
+    "description": "IPX5 water-resistant earbuds with secure sport fit and 8-hour battery. Designed for running and gym use. Ambient sound mode.",
+    "price": 3999
+  },
+  {
+    "id": "P014",
+    "name": "LiftPro Weightlifting Belt",
+    "category": "Fitness Equipment",
+    "description": "Genuine leather weightlifting belt with double prong buckle. Provides lumbar support during heavy squats and deadlifts.",
+    "price": 2499
+  },
+  {
+    "id": "P015",
+    "name": "SweatGuard Sports Headband",
+    "category": "Accessories",
+    "description": "Wide non-slip moisture-wicking headband. Keeps sweat out of eyes during running, cycling, and gym sessions.",
+    "price": 299
+  },
+  {
+    "id": "P016",
+    "name": "StretchPro Compression Tights",
+    "category": "Clothing",
+    "description": "Full-length compression tights with moisture-wicking fabric and flatlock seams. Reduces muscle fatigue during long runs.",
+    "price": 1599
+  },
+  {
+    "id": "P017",
+    "name": "RecoverStep Foam Roller",
+    "category": "Fitness Equipment",
+    "description": "High-density EVA foam roller for muscle recovery and myofascial release. Ideal post-run and post-workout.",
+    "price": 1199
+  },
+  {
+    "id": "P018",
+    "name": "NightRun Reflective Vest",
+    "category": "Accessories",
+    "description": "Lightweight adjustable reflective vest for night running and cycling. High-visibility in low light. Fits over any clothing.",
+    "price": 599
+  },
+  {
+    "id": "P019",
+    "name": "GripMax Gym Gloves",
+    "category": "Accessories",
+    "description": "Padded palm gym gloves with wrist support. Anti-slip grip for weightlifting, pull-ups, and kettlebell training.",
+    "price": 749
+  },
+  {
+    "id": "P020",
+    "name": "SpeedRope Pro Jump Rope",
+    "category": "Fitness Equipment",
+    "description": "Ball-bearing speed jump rope with adjustable cable and foam handles. Suitable for cardio, HIIT, and boxing training.",
+    "price": 849
+  }
+]
